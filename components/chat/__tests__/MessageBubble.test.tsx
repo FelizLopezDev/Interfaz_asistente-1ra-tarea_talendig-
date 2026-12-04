@@ -22,7 +22,7 @@ describe("MessageBubble", () => {
     expect(screen.getByText("10:15")).toBeInTheDocument();
   });
 
-  it("renders Tutor Ai message aligned to the left", () => {
+  it("renders Laws tutor Ai message aligned to the left", () => {
     const message: Message = {
       id: "m-2",
       role: "assistant",
@@ -33,7 +33,7 @@ describe("MessageBubble", () => {
     const { container } = render(<MessageBubble message={message} />);
 
     expect(container.firstChild).toHaveClass("justify-start");
-    expect(screen.getByText("Tutor Ai")).toBeInTheDocument();
+    expect(screen.getByText("Laws tutor Ai")).toBeInTheDocument();
     expect(
       screen.getByText("Es uno de los códigos legales más antiguos.")
     ).toBeInTheDocument();
@@ -52,7 +52,7 @@ describe("MessageBubble", () => {
     const { container } = render(<MessageBubble message={message} />);
 
     expect(container.firstChild).toHaveClass("justify-start");
-    expect(screen.getByText("Tutor Ai")).toBeInTheDocument();
+    expect(screen.getByText("Laws tutor Ai")).toBeInTheDocument();
     expect(screen.getByText("Cargando su respuesta...")).toBeInTheDocument();
   });
 });

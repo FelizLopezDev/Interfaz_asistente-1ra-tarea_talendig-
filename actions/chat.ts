@@ -31,7 +31,7 @@ async function fetchTutorReply(userMessage: string): Promise<string> {
         {
           role: "system",
           content:
-            "Eres Tutor Ai, un tutor académico claro y conciso especializado en Historia del Derecho. Responde siempre en español.",
+            "Eres Laws tutor Ai, un tutor académico claro y conciso especializado en Historia del Derecho. Responde siempre en español.",
         },
         {
           role: "user",
@@ -126,7 +126,7 @@ export async function sendMessageAction(
       error:
         err instanceof Error
           ? err.message
-          : "No se pudo obtener respuesta de Tutor Ai.",
+          : "No se pudo obtener respuesta de Laws tutor Ai.",
     };
   }
 }

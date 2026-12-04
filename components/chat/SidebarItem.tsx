@@ -18,14 +18,20 @@ export function SidebarItem({
       type="button"
       onClick={() => onSelect(conversation.id)}
       aria-current={isActive ? "page" : undefined}
-      className={`flex w-full items-center justify-between gap-2 rounded-md border px-3 py-2 text-left text-sm transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-white ${
+      className={`flex w-full items-center justify-between gap-2 rounded-md border px-3 py-2 text-left text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 ${
         isActive
-          ? "border-zinc-700 bg-zinc-900 text-white"
-          : "border-transparent text-zinc-400 hover:border-zinc-800 hover:bg-zinc-900/50 hover:text-zinc-200"
+          ? "border-amber-500/70 bg-blue-950 text-white shadow-sm"
+          : "border-transparent text-slate-700 hover:border-slate-200 hover:bg-slate-50 hover:text-blue-950"
       }`}
     >
-      <span className="min-w-0 flex-1 truncate">{conversation.title}</span>
-      <span className="shrink-0 text-[11px] text-zinc-500">
+      <span className="min-w-0 flex-1 truncate font-medium">
+        {conversation.title}
+      </span>
+      <span
+        className={`shrink-0 text-[11px] ${
+          isActive ? "text-amber-300" : "text-slate-400"
+        }`}
+      >
         {conversation.updatedAt}
       </span>
     </button>

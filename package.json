@@ -1,11 +1,14 @@
 {
-  "name": "opencode-tutor-ui",
+  "name": "laws-tutor-ai",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=18.18.0"
+  },
   "scripts": {
     "dev": "node -e \"require('fs').rmSync('.next',{recursive:true,force:true})\" && next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "next start -H 0.0.0.0",
     "test": "vitest run",
     "test:watch": "vitest"
   },
